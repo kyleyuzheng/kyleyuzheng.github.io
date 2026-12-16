@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Kyle Zheng</title>
+  <subtitle>Agentic reinforcement learning for formal mathematics and AI4Science.</subtitle>
+  <link href="https://kyleyuzheng.github.io/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://kyleyuzheng.github.io/blog/" rel="alternate" type="text/html"/>
+  <id>https://kyleyuzheng.github.io/feed.xml</id>
+  <updated>2026-12-15T21:21:38-08:00</updated>
+  <author><name>Kyle Zheng</name></author>
+  <icon>https://kyleyuzheng.github.io/assets/images/favicon-32.png</icon>
+</feed>
